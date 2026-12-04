@@ -1,0 +1,4 @@
+scenario,baseline_managers,future_managers,managers_removed,redeployed_to_ic,exited,max_layer_after,avg_span_after,gross_annual_savings_M,severance_cost_M,net_annualized_savings_M,run_rate_savings_M,top_mgr_attrition_12m,gender_impact_ratio,age40_impact_ratio
+"A. Strict Board Mandate (Uniform Layer<=7, Span>=6, No Contingents)",30488,12026,18462,6462,12000,7,15.05,2681.1,726.6,1954.5,2681.1,303,0.985,0.982
+"B. Recommended Policy (Layer<=7, Contingent Credit, IRM/CIB Span>=4, 40% Redeploy)",30488,15135,15353,6141,9212,7,12.14,2109.9,571.1,1538.8,2109.9,387,0.982,0.987
+"C. Heavy Exemptions (CBL Layer<=9, IRM/CIB Span>=3, 50% Redeploy)",30488,15800,14688,7344,7344,9,11.75,1687.8,457.2,1230.6,1687.8,400,0.997,0.992
